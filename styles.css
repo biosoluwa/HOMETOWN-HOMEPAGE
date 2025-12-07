@@ -1,0 +1,75 @@
+body{
+    background-color: white;
+      font-family: "Lato", sans-serif;
+      text-align: center;
+      margin: 0;
+}
+.hero{
+    background-image: url("images/osun-replacement.jpg");
+    background-size: cover;
+   height: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.visit{
+     background-color: #457B9D;
+    color: white;
+    padding: 3px 5px 0 5px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.enjoy {
+    background-color: #457B9D;
+    color: white;
+    padding: 0px 15px;
+    border-radius: 5px;
+    margin: 5px;
+    max-width: 325px;
+}
+
+.visit:hover{
+    cursor: pointer;
+    background-color: #E63946;
+}
+
+
+
+.main{
+   background-color:#F1FAEE ; 
+   padding: 10px 30px;
+}
+.main h2{
+    margin-bottom: 30px;
+}
+.activities{
+    display: flex;
+    justify-content: space-around;
+}
+.activities img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.activities  h3,
+.activities P{
+    color: #1D3557;
+}
+.card{
+    background-color:#A8DADC ;
+    padding: 20px 5px 20px 10px;
+    display: flex;
+    width: 350px;
+    height: 200px;
+    margin: 20px auto;
+    border-radius: 8px;
+    border-bottom: 4px solid black;
+    color: #1D3557;
+}
+.card img{
+    width: 150px;
+    border-radius: 10px;
+}
